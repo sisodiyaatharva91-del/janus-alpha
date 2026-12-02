@@ -1,8 +1,8 @@
 {
-  "bb_equity": 369947.98332773626,
-  "bb_cash": 208468.83332773627,
-  "mr_equity": 241908.35602801468,
-  "mr_cash": 241908.3560280148,
+  "bb_equity": 374356.79512196063,
+  "bb_cash": 229105.64512196067,
+  "mr_equity": 244771.13111940233,
+  "mr_cash": 244771.13111940245,
   "active_bb": {
     "SBC": {
       "entry_date": "2026-11-08",
@@ -14,16 +14,6 @@
       "regime_at_entry": "BEAR",
       "breadth_at_entry": 0.5989847715736041
     },
-    "INDOMIM": {
-      "entry_date": "2026-11-12",
-      "entry_price": 1295.0,
-      "shares": 55,
-      "net_cost": 71225.0,
-      "stop_price": 1141.057142857143,
-      "target_price": 1428.4171428571428,
-      "regime_at_entry": "BULL",
-      "breadth_at_entry": 0.6810126582278481
-    },
     "DELTACORP": {
       "entry_date": "2026-11-12",
       "entry_price": 83.51,
@@ -33,6 +23,16 @@
       "target_price": 94.85342857142858,
       "regime_at_entry": "BULL",
       "breadth_at_entry": 0.6810126582278481
+    },
+    "RAYMOND": {
+      "entry_date": "2026-12-01",
+      "entry_price": 1279.0,
+      "shares": 43,
+      "net_cost": 54997.0,
+      "stop_price": 1092.7642857142855,
+      "target_price": 1440.4042857142858,
+      "regime_at_entry": "BULL",
+      "breadth_at_entry": 0.6134663341645885
     }
   },
   "active_mr": {},
@@ -200,6 +200,17 @@
       "exit_price": 396.12142857142857,
       "shares": 200,
       "pnl": 7085.449285714276,
+      "exit_reason": "target_hit"
+    },
+    {
+      "sleeve": "Sniper",
+      "symbol": "INDOMIM",
+      "entry_date": "2026-11-12",
+      "exit_date": "2026-12-01",
+      "entry_price": 1295.0,
+      "exit_price": 1428.4171428571428,
+      "shares": 55,
+      "pnl": 7200.098442857139,
       "exit_reason": "target_hit"
     }
   ],
@@ -387,9 +398,13 @@
     {
       "date": "2026-11-30",
       "total_equity": 611856.3393557509
+    },
+    {
+      "date": "2026-12-01",
+      "total_equity": 619127.9262413629
     }
   ],
-  "last_run_date": "2026-11-30",
+  "last_run_date": "2026-12-01",
   "_reset_metadata": {
     "reset_at_utc": "2026-09-19T09:47:46+00:00",
     "reset_by": "reset_paper_state.py",
