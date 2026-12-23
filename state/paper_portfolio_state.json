@@ -1,8 +1,8 @@
 {
-  "bb_equity": 376163.0923912753,
-  "bb_cash": 192267.94239127534,
-  "mr_equity": 250775.39492751687,
-  "mr_cash": 250775.394927517,
+  "bb_equity": 371713.6046280438,
+  "bb_cash": 188866.50462804385,
+  "mr_equity": 250803.52466321966,
+  "mr_cash": 250803.52466321978,
   "active_bb": {
     "DELTACORP": {
       "entry_date": "2026-11-12",
@@ -24,15 +24,15 @@
       "regime_at_entry": "BULL",
       "breadth_at_entry": 0.6134663341645885
     },
-    "SBC": {
-      "entry_date": "2026-12-15",
-      "entry_price": 82.0,
-      "shares": 691,
-      "net_cost": 56662.0,
-      "stop_price": 75.64214285714286,
-      "target_price": 87.51014285714285,
+    "DIACABS": {
+      "entry_date": "2026-12-22",
+      "entry_price": 418.15,
+      "shares": 133,
+      "net_cost": 55613.95,
+      "stop_price": 363.8392857142857,
+      "target_price": 465.21928571428566,
       "regime_at_entry": "BULL",
-      "breadth_at_entry": 0.5841584158415841
+      "breadth_at_entry": 0.5320197044334976
     }
   },
   "active_mr": {},
@@ -234,6 +234,17 @@
       "shares": 741,
       "pnl": 4571.976999999999,
       "exit_reason": "gap_up_target"
+    },
+    {
+      "sleeve": "Sniper",
+      "symbol": "SBC",
+      "entry_date": "2026-12-15",
+      "exit_date": "2026-12-22",
+      "entry_price": 82.0,
+      "exit_price": 75.64214285714286,
+      "shares": 691,
+      "pnl": -4491.682366785717,
+      "exit_reason": "stop_hit"
     }
   ],
   "equity_curve_log": [
@@ -476,9 +487,13 @@
     {
       "date": "2026-12-21",
       "total_equity": 626938.4873187921
+    },
+    {
+      "date": "2026-12-22",
+      "total_equity": 622517.1292912634
     }
   ],
-  "last_run_date": "2026-12-21",
+  "last_run_date": "2026-12-22",
   "_reset_metadata": {
     "reset_at_utc": "2026-09-19T09:47:46+00:00",
     "reset_by": "reset_paper_state.py",
