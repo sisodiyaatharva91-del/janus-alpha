@@ -1,8 +1,8 @@
 {
-  "bb_equity": 371713.6046280438,
-  "bb_cash": 188866.50462804385,
-  "mr_equity": 250803.52466321966,
-  "mr_cash": 250803.52466321978,
+  "bb_equity": 217905.42136468063,
+  "bb_cash": 35058.32136468071,
+  "mr_equity": 404681.4968201212,
+  "mr_cash": 404681.4968201213,
   "active_bb": {
     "DELTACORP": {
       "entry_date": "2026-11-12",
@@ -491,9 +491,13 @@
     {
       "date": "2026-12-22",
       "total_equity": 622517.1292912634
+    },
+    {
+      "date": "2026-12-23",
+      "total_equity": 622586.9181848018
     }
   ],
-  "last_run_date": "2026-12-22",
+  "last_run_date": "2026-12-23",
   "_reset_metadata": {
     "reset_at_utc": "2026-09-19T09:47:46+00:00",
     "reset_by": "reset_paper_state.py",
