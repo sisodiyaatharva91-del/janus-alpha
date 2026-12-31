@@ -1,8 +1,8 @@
 {
-  "bb_equity": 217954.28522225513,
-  "bb_cash": 35107.185222255226,
-  "mr_equity": 404772.2439841881,
-  "mr_cash": 404772.24398418824,
+  "bb_equity": 217978.72296832217,
+  "bb_cash": 35131.62296832226,
+  "mr_equity": 404817.6283697412,
+  "mr_cash": 309330.0783697413,
   "active_bb": {
     "DELTACORP": {
       "entry_date": "2026-11-12",
@@ -35,7 +35,22 @@
       "breadth_at_entry": 0.5320197044334976
     }
   },
-  "active_mr": {},
+  "active_mr": {
+    "HDFCBANK": {
+      "entry_date": "2026-12-30",
+      "entry_price": 831.8,
+      "shares": 57,
+      "net_cost": 47412.6,
+      "trading_days": 0
+    },
+    "TFCILTD": {
+      "entry_date": "2026-12-30",
+      "entry_price": 124.87,
+      "shares": 385,
+      "net_cost": 48074.950000000004,
+      "trading_days": 0
+    }
+  },
   "closed_trades_log": [
     {
       "sleeve": "MR",
@@ -503,9 +518,13 @@
     {
       "date": "2026-12-28",
       "total_equity": 622726.5292064432
+    },
+    {
+      "date": "2026-12-30",
+      "total_equity": 622796.3513380634
     }
   ],
-  "last_run_date": "2026-12-28",
+  "last_run_date": "2026-12-30",
   "_reset_metadata": {
     "reset_at_utc": "2026-09-19T09:47:46+00:00",
     "reset_by": "reset_paper_state.py",
