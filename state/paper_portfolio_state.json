@@ -1,8 +1,8 @@
 {
-  "bb_equity": 217978.72296832217,
-  "bb_cash": 35131.62296832226,
-  "mr_equity": 404817.6283697412,
-  "mr_cash": 309330.0783697413,
+  "bb_equity": 217997.85972950765,
+  "bb_cash": 35150.75972950776,
+  "mr_equity": 404853.16806908563,
+  "mr_cash": 309365.61806908576,
   "active_bb": {
     "DELTACORP": {
       "entry_date": "2026-11-12",
@@ -41,14 +41,14 @@
       "entry_price": 831.8,
       "shares": 57,
       "net_cost": 47412.6,
-      "trading_days": 0
+      "trading_days": 1
     },
     "TFCILTD": {
       "entry_date": "2026-12-30",
       "entry_price": 124.87,
       "shares": 385,
       "net_cost": 48074.950000000004,
-      "trading_days": 0
+      "trading_days": 1
     }
   },
   "closed_trades_log": [
@@ -522,9 +522,13 @@
     {
       "date": "2026-12-30",
       "total_equity": 622796.3513380634
+    },
+    {
+      "date": "2026-12-31",
+      "total_equity": 622851.0277985933
     }
   ],
-  "last_run_date": "2026-12-30",
+  "last_run_date": "2026-12-31",
   "_reset_metadata": {
     "reset_at_utc": "2026-09-19T09:47:46+00:00",
     "reset_by": "reset_paper_state.py",
